@@ -1,0 +1,10 @@
+.env
+# Aiken compilation artifacts
+artifacts/
+*plutus.json
+# Aiken's project working directory
+build/
+# Aiken's default documentation export
+docs/
+# Web stuff
+node_modules/

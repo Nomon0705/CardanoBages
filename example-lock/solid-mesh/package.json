@@ -1,0 +1,27 @@
+{
+  "name": "solid-mesh",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@meshsdk/configs": "link:@meshsdk/configs",
+    "@meshsdk/transaction": "link:@meshsdk/transaction",
+    "@meshsdk/core": "link:@meshsdk/core",
+    "@meshsdk/core-csl": "^1.9.0-beta.37",
+    "@meshsdk/core-cst": "^1.9.0-beta.37",
+    "solid-js": "^1.9.5"
+  },
+  "devDependencies": {
+    "typescript": "~5.7.2",
+    "vite": "^6.3.1",
+    "vite-plugin-node-polyfills": "^0.23.0",
+    "vite-plugin-solid": "^2.11.6",
+    "vite-plugin-top-level-await": "^1.5.0",
+    "vite-plugin-wasm": "^3.4.1"
+  }
+}
